@@ -2,7 +2,7 @@
 
 An RL agent only ever sees one thing: a number called the reward. This week you'll build an agent that learns from that number, and then watch a robot exploit a badly written one. That problem is what the rest of the project is about.
 
-About 5 to 7 hours. Due Sunday 11:59 PM.
+About 5 to 7 hours. Due Sunday 11:59 PM. You have one week to finish all of the assignment (every question, Part A and Part B), so don't leave it for the last night.
 
 ## What to read / watch
 
