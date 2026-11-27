@@ -1,0 +1,55 @@
+name: Check submission
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+  contents: read
+
+jobs:
+  check:
+    if: startsWith(github.event.issue.title, 'Week')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const issue = context.payload.issue;
+            const deadlines = JSON.parse(fs.readFileSync('deadlines.json', 'utf8'));
+
+            const m = (issue.body || '').match(/\*\*Week:\*\*\s*(\d+)/i)
+                   || issue.title.match(/Week\s*(\d+)/i);
+            const week = m ? m[1] : null;
+            const deadline = week ? deadlines[week] : null;
+            const labels = [];
+            let msg;
+
+            if (!week) {
+              labels.push('check-week');
+              msg = 'Could not read the week number. Please edit the issue and fill in the Week field.';
+            } else if (!deadline) {
+              labels.push('deadline-not-set');
+              msg = 'Submission for week ' + week + ' received. No deadline has been set for this week yet.';
+            } else {
+              const due = new Date(deadline);
+              const sent = new Date(issue.created_at);
+              const ist = d => d.toLocaleString('en-IN', { timeZone: 'Asia/Kolkata', dateStyle: 'medium', timeStyle: 'short' }) + ' IST';
+              if (sent <= due) {
+                labels.push('on-time');
+                msg = 'Week ' + week + ' submission received on time (' + ist(sent) + '). Deadline was ' + ist(due) + '.';
+              } else {
+                const mins = Math.round((sent - due) / 60000);
+                const late = mins >= 1440
+                  ? Math.floor(mins / 1440) + ' day(s) ' + Math.floor((mins % 1440) / 60) + ' hour(s)'
+                  : Math.floor(mins / 60) + ' hour(s) ' + (mins % 60) + ' minute(s)';
+                labels.push('late');
+                msg = 'Week ' + week + ' submission received late (' + ist(sent) + '). Deadline was ' + ist(due) + ', so this is ' + late + ' late.';
+              }
+            }
+
+            await github.rest.issues.addLabels({ ...context.repo, issue_number: issue.number, labels });
+            await github.rest.issues.createComment({ ...context.repo, issue_number: issue.number, body: msg });
