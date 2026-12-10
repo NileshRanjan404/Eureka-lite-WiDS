@@ -35,7 +35,7 @@ If you're short on time, read [Notes.md](./Notes.md) first. It's a short written
 - Text: [Gymnasium basic usage](https://gymnasium.farama.org/introduction/basic_usage/)
 
 **Reward hacking**
-- Video: [Robert Miles, "Reward Hacking" (Concrete Problems in AI Safety, part 3)](https://www.youtube.com/results?search_query=Robert+Miles+Reward+Hacking+Concrete+Problems+in+AI+Safety+Part+3). It's about 7 minutes.
+- Video: [Robert Miles, "Reward Hacking" (Concrete Problems in AI Safety, part 3)](https://youtu.be/92qDfT8pENs). It's about 7 minutes.
 - Text: [OpenAI, Faulty Reward Functions in the Wild](https://openai.com/index/faulty-reward-functions/)
 - Text: the abstract and intro of the [Eureka paper](https://arxiv.org/abs/2310.12931), just to see where we're going
 
