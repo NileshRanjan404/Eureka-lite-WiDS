@@ -13,7 +13,7 @@ All the notebooks in this repo are Jupyter notebooks. If you haven't used one be
 
 You don't need to install anything. You can run the notebooks in [Google Colab](https://colab.research.google.com/), right in your browser. Open Colab, go to File > Open notebook > GitHub, paste this repo's link and pick the notebook. Here's a short video on how to use Colab:
 
-- [Google Colab tutorial for beginners](https://www.youtube.com/results?search_query=Google+Colab+Tutorial+for+Beginners+Get+Started+with+Google+Colab+Doga+Ozgon)
+- [Google Colab tutorial for beginners](https://youtu.be/RLYoEyIHL6A)
 
 Colab resets if you leave it idle for a while, so if something stops working, just run the cells again from the top. To keep your changes, use File > Save a copy in Drive.
 
