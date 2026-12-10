@@ -27,7 +27,7 @@ If you're short on time, read [Notes.md](./Notes.md) first. It's a short written
 - Text: [Hugging Face Deep RL course, Unit 1](https://huggingface.co/learn/deep-rl-course/unit1/introduction)
 
 **Q-learning and exploration**
-- Video: the "Reinforcement Learning, by the Book" series on the [Mutual Information](https://www.youtube.com/@Mutual_Information) channel. Start with the first video, then the one on TD learning and Q-learning.
+- Video: the ["Reinforcement Learning, by the Book"](https://youtube.com/playlist?list=PLzvYlJMoZ02Dxtwe-MmH4nOB5jYlMGBjr) playlist on the [Mutual Information](https://www.youtube.com/@Mutual_Information) channel. Start with the first video, then the one on TD learning and Q-learning.
 - Text: [Hugging Face Deep RL course, Unit 2](https://huggingface.co/learn/deep-rl-course/unit2/introduction)
 - Text: Sutton & Barto, sections 6.4 and 6.5 (SARSA and Q-learning)
 
