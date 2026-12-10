@@ -8,8 +8,8 @@ About 5 to 7 hours. Due Sunday 11:59 PM. You have one week to finish all of the 
 
 All the notebooks in this repo are Jupyter notebooks. If you haven't used one before, these videos explain how it works:
 
-- [Corey Schafer's Jupyter tutorial](https://www.youtube.com/results?search_query=Corey+Schafer+Jupyter+Notebook+Tutorial+Introduction+Setup+and+Walkthrough)
-- [Rob Mulla's Jupyter guide](https://www.youtube.com/results?search_query=Rob+Mulla+Jupyter+Notebook+Complete+Beginner+Guide+Google+Colab+Kaggle)
+- [Corey Schafer's Jupyter tutorial](https://youtu.be/HW29067qVWk)
+- [Rob Mulla's Jupyter guide](https://youtu.be/5pf0_bpNbkw)
 
 You don't need to install anything. You can run the notebooks in [Google Colab](https://colab.research.google.com/), right in your browser. Open Colab, go to File > Open notebook > GitHub, paste this repo's link and pick the notebook. Here's a short video on how to use Colab:
 
