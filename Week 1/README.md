@@ -4,6 +4,19 @@ An RL agent only ever sees one thing: a number called the reward. This week you'
 
 About 5 to 7 hours. Due Sunday 11:59 PM. You have one week to finish all of the assignment (every question, Part A and Part B), so don't leave it for the last night. To submit, push your work to a `week1/` folder in your own public GitHub repo, then [open a new issue here](https://github.com/NileshRanjan404/Eureka-lite-WiDS/issues/new?template=week-submission.md) with your repo link.
 
+## Before you start: Jupyter and Colab
+
+All the notebooks in this repo are Jupyter notebooks. If you haven't used one before, these videos explain how it works:
+
+- [Corey Schafer's Jupyter tutorial](https://www.youtube.com/results?search_query=Corey+Schafer+Jupyter+Notebook+Tutorial+Introduction+Setup+and+Walkthrough)
+- [Rob Mulla's Jupyter guide](https://www.youtube.com/results?search_query=Rob+Mulla+Jupyter+Notebook+Complete+Beginner+Guide+Google+Colab+Kaggle)
+
+You don't need to install anything. You can run the notebooks in [Google Colab](https://colab.research.google.com/), right in your browser. Open Colab, go to File > Open notebook > GitHub, paste this repo's link and pick the notebook. Here's a short video on how to use Colab:
+
+- [Google Colab tutorial for beginners](https://www.youtube.com/results?search_query=Google+Colab+Tutorial+for+Beginners+Get+Started+with+Google+Colab+Doga+Ozgon)
+
+Colab resets if you leave it idle for a while, so if something stops working, just run the cells again from the top. To keep your changes, use File > Save a copy in Drive.
+
 ## What to read / watch
 
 If you're short on time, read [Notes.md](./Notes.md) first. It's a short written summary of the whole week. After that, pick whichever you like, video or text. They cover the same stuff.
