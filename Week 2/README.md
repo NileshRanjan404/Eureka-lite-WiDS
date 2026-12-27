@@ -19,7 +19,7 @@ If you're short on time, read [Notes.md](./Notes.md) first. It's a short written
 
 **PPO**
 - Video: [Hugging Face Deep RL course, Unit 8 (PPO)](https://huggingface.co/learn/deep-rl-course/unit8/introduction) has a video for each part
-- Video: [a PPO explainer on YouTube](https://www.youtube.com/results?search_query=proximal+policy+optimization+explained). Pick any one with a clear walkthrough of the clipped objective.
+- Video: [An Introduction to Proximal Policy Optimization (PPO), Udacity Deep RL](https://www.youtube.com/watch?v=vQ_ifavFBkI). About 14 minutes, covers the advantage and the clipped objective.
 - Text: [Spinning Up, PPO](https://spinningup.openai.com/en/latest/algorithms/ppo.html)
 - Text: [The PPO paper](https://arxiv.org/abs/1707.06347). Section 3 is the part that matters, it's about one page.
 - Text, if you want more detail: [The 37 implementation details of PPO](https://iclr-blog-track.github.io/2022/03/25/ppo-implementation-details/)
