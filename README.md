@@ -13,15 +13,15 @@ Everything runs on Google Colab, so you don't need a robot or your own GPU.
 - **Week 1:** RL basics. You write Q-learning yourself, then break a robot on purpose with a bad reward.
 - **Week 2:** PPO on MuJoCo robots (Reacher, Hopper, Ant) using Stable-Baselines3. Learning to read training curves and figure out when the reward is the problem.
 - **Week 3:** The Eureka-style loop. Prompt an LLM with the environment code, run the reward it writes, train, feed the results back, repeat.
-- **Week 4:** Final project. Pick a new robot task and compare an LLM-written reward against one you wrote by hand. If you want an extra challenge, wrap your trained policy in a ROS 2 node.
+- **Week 4:** Final project, no new teaching. You pick a track (a tool around the loop, your own robot, hunting reward hacks, or a ROS 2 node), build it in your own repo, compare it against a hand-written reward, and record a demo video of at least 2 minutes.
 
-Only Week 1 is up right now. The rest will go up before each week starts.
+All four weeks are up now. Each week's folder has its own README with the schedule and what to submit.
 
 ## How it works
 
-Every week has some videos and reading, a couple of notebooks to go through, and an assignment with tests built into the notebook so you can check your own answers. Plan for about 5 to 7 hours a week. We'll have a call once a week for doubts.
+Every week has some videos and reading, a couple of notebooks to go through, and an assignment with tests built into the notebook so you can check your own answers. Plan for about 5 to 7 hours a week for Weeks 1 to 3, and more like 15 to 20 for the Week 4 project. We'll have a call once a week for doubts.
 
-You'll submit by pushing your notebooks to your own GitHub repo, one folder per week.
+You'll submit by pushing your notebooks to your own GitHub repo, one folder per week, and opening a submission issue here. Week 4 is a project, so you link your project repo instead.
 
 ## What you need
 
